@@ -1,6 +1,7 @@
 import { CardProject } from "./ui/cardProj";
 import InOrbit from "../assets/Inorbit2.png";
 import BuscaCep from "../assets/buscaCep.png";
+import AcademicDoc from "../assets/academidoc.png"
 import ControledeContatos from "../assets/ControledeContatos.png";
 import PlayerDeAudioBook from "../assets/Playerdeaudiobook.png";
 import TeiaApp from "../assets/TeiaApp.png";
@@ -61,6 +62,23 @@ export function Projects() {
       </h1>
       <div className="w-full p-4 flex flex-col flex-wrap items-center justify-center gap-7 ">
         <div className="w-full h-full flex flex-col gap-10">
+          <CardProject
+            key={"AcademicDoc"}
+            title="AcademicDoc"
+            description="Esse projeto consiste em um SAS simples e gratuito para formatar documentos de acordo com a norma ABNT NBR 14724:2017."
+            tags={[
+              "React.js",
+              "Typescipt",
+              "tailwindcss",
+              "FastAPI",
+              "PostgreSQL",
+              "Python",
+            ]}
+            repository="https://github.com/UerikSilvaCavalcante/AcademicDoc"
+            reverse={true}
+            href="https://academic-doc.vercel.app/"
+            src={AcademicDoc}
+          />
           <CardProject
             key={"InOrbit"}
             title="InOrbit"
